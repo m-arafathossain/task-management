@@ -2,10 +2,10 @@ import { House } from 'lucide-react-native';
 
 type TabIconProps = {
   color: string;
-  size: number;
+  size?: number;
 };
 
-const MyTasksIcon = ({ color, size }: TabIconProps) => {
+const MyTasksIcon = ({ color, size = 24 }: TabIconProps) => {
   return <House color={color} size={size} />;
 };
 
