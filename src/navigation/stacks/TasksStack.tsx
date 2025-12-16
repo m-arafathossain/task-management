@@ -1,7 +1,7 @@
 import React from 'react';
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
 import type { NavigationProp } from '@react-navigation/native';
-import TestScreen from '../../screen/TestScreen';
+import TestScreen from '@screens/TestScreen';
 
 export type TasksStackParamList = {
   Tasks: undefined;

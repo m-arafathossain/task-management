@@ -8,5 +8,4 @@ import type { TasksStackParamList } from './stacks/TasksStack';
 
 export type RootNavigationProp = NativeStackNavigationProp<RootStackParamList>;
 export type AppTabNavigationProp = BottomTabNavigationProp<AppTabParamList>;
-export type TasksNavigationProp =
-  NativeStackNavigationProp<TasksStackParamList>;
+export type TasksNavigationProp = NativeStackNavigationProp<TasksStackParamList>;

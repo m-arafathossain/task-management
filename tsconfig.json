@@ -1,8 +1,23 @@
 {
   "extends": "@react-native/typescript-config",
   "compilerOptions": {
+    "baseUrl": ".",
     "types": ["jest"],
+    "paths": {
+      "@components/*": ["src/components/*"],
+      "@theme/*": ["src/theme/*"],
+      "@stacks/*": ["src/navigation/stacks/*"],
+      "@navigation/*": ["src/navigation/*"],
+      "@screens/*": ["src/screens/*"]
+    },
+    "strict": true,
+    "noUnusedLocals": false,
+    "noImplicitAny": true,
+    "noUnusedParameters": false,
+    "strictNullChecks": true,
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true
   },
-  "include": ["**/*.ts", "**/*.tsx"],
-  "exclude": ["**/node_modules", "**/Pods"]
+  "include": ["src/**/*"],
+  "exclude": ["node_modules", "Pods"]
 }

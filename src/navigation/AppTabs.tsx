@@ -6,9 +6,10 @@ import {
   type BottomTabNavigationOptions,
   createBottomTabNavigator,
 } from '@react-navigation/bottom-tabs';
-import { MyTasksIcon } from '../components/navigation';
-import { Fonts } from '../theme/font';
-import TasksStack from './stacks/TasksStack';
+
+import { MyTasksIcon } from '@components/navigation';
+import { Fonts } from '@theme/font';
+import TasksStack from '@stacks/TasksStack';
 
 export type AppTabParamList = {
   TasksTab: undefined;
