@@ -10,6 +10,7 @@ import {
 import { MyTasksIcon } from '@components/navigation';
 import { Fonts } from '@theme/fonts';
 import TasksStack from '@stacks/TasksStack';
+import { Colors } from '@theme/colors';
 
 export type AppTabParamList = {
   TasksTab: undefined;
@@ -24,7 +25,8 @@ const AppTabs = () => {
     () => ({
       tabBarActiveTintColor: 'green',
       tabBarStyle: {
-        backgroundColor: '#FFFFFF',
+        backgroundColor: Colors.background,
+        position: 'absolute',
         height: Platform.select({
           ios: 64 + insets.bottom,
           android: 64 + insets.bottom,
@@ -32,7 +34,6 @@ const AppTabs = () => {
       },
       tabBarLabelStyle: {
         fontSize: 12,
-        fontWeight: '400',
         fontFamily: Fonts.figtree.regular,
       },
       headerShown: false,

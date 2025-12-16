@@ -1,10 +1,10 @@
 import React from 'react';
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
 import type { NavigationProp } from '@react-navigation/native';
-import TestScreen from '@screens/TestScreen';
+import MyTasks from '@features/tasks/screens/MyTasks';
 
 export type TasksStackParamList = {
-  Tasks: undefined;
+  MyTasks: undefined;
 };
 
 export type HomeStackNavigation = NavigationProp<TasksStackParamList>;
@@ -16,9 +16,9 @@ export default function TasksStack() {
       screenOptions={{
         headerShown: false,
       }}
-      initialRouteName={'Tasks'}
+      initialRouteName={'MyTasks'}
     >
-      <Stack.Screen name="Tasks" component={TestScreen} />
+      <Stack.Screen name="MyTasks" component={MyTasks} />
     </Stack.Navigator>
   );
 }

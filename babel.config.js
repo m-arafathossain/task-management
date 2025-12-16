@@ -9,9 +9,12 @@ module.exports = {
         alias: {
           '@components': './src/components',
           '@theme': './src/theme',
+          '@utils': './src/utils',
+          '@store': './src/store',
           '@navigation': './src/navigation',
           '@stacks': './src/navigation/stacks',
           '@screens': './src/screens',
+          '@features': './src/features',
         },
       },
     ],
