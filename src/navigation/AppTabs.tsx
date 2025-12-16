@@ -8,7 +8,7 @@ import {
 } from '@react-navigation/bottom-tabs';
 
 import { MyTasksIcon } from '@components/navigation';
-import { Fonts } from '@theme/font';
+import { Fonts } from '@theme/fonts';
 import TasksStack from '@stacks/TasksStack';
 
 export type AppTabParamList = {
