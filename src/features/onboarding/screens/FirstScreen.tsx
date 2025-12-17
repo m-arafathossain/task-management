@@ -7,21 +7,17 @@ import { MoveLeft, ChevronRight } from 'lucide-react-native';
 import RenderImage from '@components/ui/RenderImage';
 import RenderButton from '@components/ui/RenderButton';
 import OnboardingContent from '@features/onboarding/components/OnboardingContent';
-import { skipOnboarding } from '@store/slices/onboardingSlice';
-import { useNavigation } from '@react-navigation/native';
-import type { StackNavigation } from '@navigation/RootNavigator';
-import { useAppDispatch } from '@store/index';
+import { useOnboardingHandlers } from '@features/onboarding/hooks/useOnboardingHandlers';
 
 export default function FirstScreen() {
-  const dispatch = useAppDispatch();
-  const navigation = useNavigation<StackNavigation>();
-
-  const handleNextPress = () => {
-    navigation.navigate('SecondScreen');
-  };
+  const { skip, goNext } = useOnboardingHandlers();
 
   const handleSkipPress = () => {
-    dispatch(skipOnboarding());
+    skip();
+  };
+
+  const handleNextPress = () => {
+    goNext('SecondScreen');
   };
 
   return (

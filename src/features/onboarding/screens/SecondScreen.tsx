@@ -7,25 +7,21 @@ import RenderButton from '@components/ui/RenderButton';
 import { ChevronRight, MoveLeft } from 'lucide-react-native';
 import { Spacing } from '@theme/spacing';
 import { Colors } from '@theme/colors';
-import { useAppDispatch } from '@store/index';
-import { useNavigation } from '@react-navigation/native';
-import type { StackNavigation } from '@navigation/RootNavigator';
-import { skipOnboarding } from '@store/slices/onboardingSlice';
+import { useOnboardingHandlers } from '@features/onboarding/hooks/useOnboardingHandlers';
 
 export default function SecondScreen() {
-  const dispatch = useAppDispatch();
-  const navigation = useNavigation<StackNavigation>();
+  const { goBack, skip, goNext } = useOnboardingHandlers();
 
   const handleBackPress = () => {
-    navigation.goBack();
-  };
-
-  const handleNextPress = () => {
-    navigation.navigate('LastScreen');
+    goBack();
   };
 
   const handleSkipPress = () => {
-    dispatch(skipOnboarding());
+    skip();
+  };
+
+  const handleNextPress = () => {
+    goNext('LastScreen');
   };
 
   return (

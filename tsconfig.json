@@ -11,7 +11,8 @@
       "@stacks/*": ["src/navigation/stacks/*"],
       "@navigation/*": ["src/navigation/*"],
       "@screens/*": ["src/screens/*"],
-      "@features/*": ["src/features/*"]
+      "@features/*": ["src/features/*"],
+      "@hooks/*": ["src/hooks/*"]
     },
     "strict": true,
     "noUnusedLocals": false,
