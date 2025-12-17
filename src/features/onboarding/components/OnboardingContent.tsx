@@ -43,6 +43,7 @@ const styles = StyleSheet.create({
   description: {
     color: Colors.textSecondary,
     textAlign: 'center',
+    fontFamily: Fonts.poppins.bold,
   },
   imageContainer: {
     paddingTop: Spacing.xl,

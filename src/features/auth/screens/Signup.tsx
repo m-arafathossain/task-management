@@ -144,7 +144,7 @@ export default function Signup() {
           value={form.firstName}
           onChangeText={text => handleChange('firstName', text)}
           placeholder="e.g. Arafat"
-          containerStyle={{ paddingVertical: Spacing.md }}
+          containerStyle={{ paddingVertical: Spacing.sm }}
           error={formErrors.firstName}
         />
 
@@ -153,7 +153,7 @@ export default function Signup() {
           value={form.lastName}
           onChangeText={text => handleChange('lastName', text)}
           placeholder="e.g. Hossain"
-          containerStyle={{ paddingVertical: Spacing.md }}
+          containerStyle={{ paddingVertical: Spacing.sm }}
           error={formErrors.lastName}
         />
 
@@ -164,7 +164,7 @@ export default function Signup() {
           placeholder="e.g. kristin.cooper@example.com"
           keyboardType="email-address"
           autoCapitalize="none"
-          containerStyle={{ paddingVertical: Spacing.md }}
+          containerStyle={{ paddingVertical: Spacing.sm }}
           error={formErrors.email}
         />
 
@@ -173,7 +173,7 @@ export default function Signup() {
           value={form.address}
           onChangeText={text => handleChange('address', text)}
           placeholder="e.g. 1234 Elm Street, Springfield, IL"
-          containerStyle={{ paddingVertical: Spacing.md }}
+          containerStyle={{ paddingVertical: Spacing.sm }}
           error={formErrors.address}
         />
 
@@ -184,7 +184,7 @@ export default function Signup() {
           placeholder="Enter your password"
           secureTextEntry={!showPassword}
           toggleShowPassword={toggleShowPassword}
-          containerStyle={{ paddingVertical: Spacing.md }}
+          containerStyle={{ paddingVertical: Spacing.sm }}
           icon={
             showPassword ? (
               <Eye size={20} color={Colors.textSecondary} />
@@ -202,7 +202,7 @@ export default function Signup() {
           placeholder="Enter your password again"
           secureTextEntry={!showPassword}
           toggleShowPassword={toggleShowPassword}
-          containerStyle={{ paddingVertical: Spacing.md }}
+          containerStyle={{ paddingVertical: Spacing.sm }}
           icon={
             showPassword ? (
               <Eye size={20} color={Colors.textSecondary} />

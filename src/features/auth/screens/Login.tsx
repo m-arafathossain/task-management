@@ -108,7 +108,7 @@ export default function Login() {
           placeholder="Enter your password"
           secureTextEntry={!showPassword}
           toggleShowPassword={toggleShowPassword}
-          containerStyle={{ paddingVertical: Spacing.md }}
+          containerStyle={{ paddingVertical: Spacing.sm }}
           icon={
             showPassword ? (
               <Eye size={20} color={Colors.textSecondary} />
