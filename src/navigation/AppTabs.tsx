@@ -45,14 +45,16 @@ const AppTabs = () => {
     return <Text style={styles.label}>{label}</Text>;
   };
 
+  const renderTabBarBackground = () => {
+    return <View style={styles.tabBarBackground} />;
+  };
+
   const screenOptions = useMemo<BottomTabNavigationOptions>(
     () => ({
       tabBarActiveTintColor: Colors.textLight,
       tabBarInactiveTintColor: Colors.textPrimary,
       tabBarStyle: {
-        backgroundColor: Colors.background,
-        borderTopLeftRadius: 16,
-        borderTopRightRadius: 16,
+        backgroundColor: 'transparent',
         position: 'absolute',
         elevation: 0,
         borderTopWidth: 0,
@@ -61,13 +63,11 @@ const AppTabs = () => {
           android: 64 + insets.bottom,
         }),
       },
-      sceneStyle: { paddingBottom: 64 + insets.bottom },
+      tabBarBackground: renderTabBarBackground,
+      sceneStyle: { paddingBottom: 64 + insets.bottom, backgroundColor: Colors.backgroundLight },
       tabBarLabelStyle: {
         fontSize: 12,
         fontFamily: Fonts.figtree.regular,
-      },
-      tabBarIconStyle: {
-        marginTop: 0,
       },
       headerShown: false,
     }),
@@ -105,6 +105,13 @@ const AppTabs = () => {
 };
 
 const styles = StyleSheet.create({
+  tabBarBackground: {
+    flex: 1,
+    backgroundColor: Colors.background,
+    borderTopLeftRadius: 16,
+    borderTopRightRadius: 16,
+    overflow: 'hidden',
+  },
   activeIconWrapper: {
     width: 68,
     height: 68,
