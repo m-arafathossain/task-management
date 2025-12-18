@@ -47,6 +47,6 @@ const baseQueryWithTimeoutAndAuth: BaseQueryFn<
 export const baseApi = createApi({
   reducerPath: 'baseApi',
   baseQuery: baseQueryWithTimeoutAndAuth,
-  tagTypes: ['User'],
+  tagTypes: ['User', 'Task'],
   endpoints: () => ({}),
 });

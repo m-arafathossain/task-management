@@ -10,7 +10,7 @@ export const useOnboardingHandlers = () => {
   const token = useAppSelector(state => state.auth.accessToken);
 
   const goNext = (screen: keyof RootStackParamList) => {
-    navigation.navigate(screen);
+    navigation.navigate(screen as any);
   };
 
   const goBack = () => {

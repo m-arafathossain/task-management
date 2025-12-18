@@ -13,7 +13,6 @@ module.exports = {
           '@store': './src/store',
           '@navigation': './src/navigation',
           '@stacks': './src/navigation/stacks',
-          '@screens': './src/screens',
           '@features': './src/features',
           '@hooks': './src/hooks',
         },

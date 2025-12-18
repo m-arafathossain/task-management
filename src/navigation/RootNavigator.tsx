@@ -26,9 +26,6 @@ const Stack = createNativeStackNavigator<RootStackParamList>();
 const RootNavigator = () => {
   const onboardingCompleted = useAppSelector(state => state.onboarding.completed);
   const token = useAppSelector(state => state.auth.accessToken);
-  const { accessToken, user } = useAppSelector(state => state.auth);
-
-  console.log('accessToken, user', accessToken, user);
 
   return (
     <Stack.Navigator

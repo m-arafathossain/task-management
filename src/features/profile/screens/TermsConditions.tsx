@@ -3,7 +3,6 @@ import React from 'react';
 import RenderHeader from '@components/ui/RenderHeader';
 import { Colors } from '@theme/colors';
 import { Spacing } from '@theme/spacing';
-import { Fonts } from '@theme/fonts';
 import TermsContent from '@features/profile/components/TermsContent';
 
 export default function TermsConditions() {
@@ -56,30 +55,4 @@ const styles = StyleSheet.create({
     paddingHorizontal: Spacing.md,
   },
   btnContainer: { marginVertical: 40 },
-  row: {
-    backgroundColor: '#fff',
-    borderRadius: 8,
-    height: 52,
-    paddingHorizontal: 16,
-    marginBottom: 10,
-    flexDirection: 'row',
-    alignItems: 'center',
-    justifyContent: 'space-between',
-    elevation: 2,
-  },
-  left: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: 12,
-  },
-  label: {
-    fontSize: 14,
-    fontFamily: Fonts.poppins.regular,
-    color: Colors.textPrimary,
-  },
-  deleteLabel: {
-    fontSize: 14,
-    fontFamily: Fonts.poppins.regular,
-    color: Colors.error,
-  },
 });
